@@ -1,5 +1,5 @@
 {% set name = "s2n" %}
-{% set version = "1.7.16" %}
+{% set version = "1.7.17" %}
 
 package:
   name: {{ name|lower }}
@@ -7,10 +7,10 @@ package:
 
 source:
   url: https://github.com/awslabs/{{ name }}/archive/v{{ version }}.tar.gz
-  sha256: 2e67f618d42bb03c9b96ce6caf071efbba48359bb9c9d65fe1d7ccb3ec301185
+  sha256: 43602b6acdbb4b5670e80f19411c7384fbc8b1d4048727f9ed24e50767d557fc
 
 build:
-  number: 1
+  number: 0
   skip: true  # [win]
   run_exports:
     - {{ pin_subpackage("s2n", max_pin="x.x.x") }}
